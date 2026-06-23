@@ -1,0 +1,5 @@
+Laptop;8000000.0;5
+Mouse;150000.0;10
+Keyboard;300000.0;8
+Monitor;2500000.0;4
+Flashdisk;100000.0;20
